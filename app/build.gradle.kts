@@ -6,13 +6,13 @@ plugins {
 
 android {
     namespace = "com.replica.cleaner"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         // Package name from MOBAPPS DATA CLEANER APP sheet (AdMob + Firebase)
         applicationId = "com.mob.ccleaner.storage.avg.cleaner.phone.androidcleaner"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 51
         versionName = "1.0.50"
         vectorDrawables { useSupportLibrary = true }
